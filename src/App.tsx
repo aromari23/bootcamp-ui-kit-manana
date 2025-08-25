@@ -1,7 +1,8 @@
 import React from 'react'
+import {Bar} from '@v-uik/bar'
 
 function App() {
-    return <>write here</>
+    return <><Bar></Bar></>
 }
 
 export default App
